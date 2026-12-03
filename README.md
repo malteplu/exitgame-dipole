@@ -84,7 +84,7 @@ function render(){
  document.getElementById("aur").style.opacity=st.door?1:nDone()/5;showT();
  const g=document.getElementById("game");
  if(cur===null){
-  if(st.door){g.innerHTML=`<div class="card"><h3>🌌 Die Tür springt auf – die Polarlichter kehren zurück!</h3><p>Euer Geheimnis: Eine polare Bindung macht noch nicht jedes Molekül zum Dipol. Entscheidend sind die EN-Differenz <i>und</i> die Struktur. Bei CO₂ heben sich die Wirkungen auf, bei Wasser nicht. Und CH₄ hat gar keine polaren Bindungen. 🎄 (Text: Vorschlag, fachlich prüfen)</p><p>Eure Symbole: ${MOL.map(m=>m.sym).join(" ")}</p></div>`;return}
+  if(st.door){g.innerHTML=`<div class="card"><h3>🌌 Die Tür springt auf – die Polarlichter kehren zurück!</h3><p>Euer Geheimnis: Eine polare Bindung macht noch nicht jedes Molekül zum Dipol. Entscheidend sind die EN-Differenz <i>und</i> die Struktur. Bei CO₂ heben sich die Wirkungen auf, bei Wasser nicht. Und CH₄ hat gar keine polaren Bindungen. 🎄 </p><p>Eure Symbole: ${MOL.map(m=>m.sym).join(" ")}</p></div>`;return}
   if(nDone()==4){doorView(g);return}
   g.innerHTML=`<div class="card">Tippt auf einen Stern. Jetzt: <span class="role">${messer()}</span> ist Messer:in, <span class="role">${waechter()}</span> ist Struktur-Wächter:in.</div>`;return}
  const m=MOL[cur];
