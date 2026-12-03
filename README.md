@@ -26,7 +26,7 @@ svg text{font-family:system-ui}
 <h1>❄️ Eingeschlossen im Observatorium 🎄</h1>
 <div id="timer"></div>
 <p style="text-align:center;opacity:.85">Die Polarlichter sind verschwunden, die Tür ist verschlossen. Jedes Schloss gehört zu einem Stern. Jede:r von euch kennt nur die Hälfte der Informationen – sprecht miteinander!</p>
-<div class="card"><details><summary>📜 Erinnerungskarte (Vorschlag – fachlich prüfen)</summary>
+<div class="card"><details><summary>📜 Erinnerungskarte </summary>
 <p>In einem Dipol sind die Elektronen so verteilt, dass Teilladungen (δ+ und δ−) entstehen – wie beim Wasserstrahl, den ein aufgeladener Ballon ablenkt.</p>
 <p><b>Eure Regel:</b> EN-Differenz zwischen 0,5 und 1,7 → polare Bindung. Kleiner als 0,5 → unpolare Bindung.</p>
 <p>Ob das ganze Molekül ein Dipol ist, hängt zusätzlich von der Struktur ab: Heben sich die Wirkungen der Bindungen auf?</p></details></div>
